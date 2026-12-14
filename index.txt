@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Gifted Rabbit</title></head>
+<body style="font-family:Arial,sans-serif;max-width:760px;margin:60px auto;padding:0 16px;line-height:1.6;text-align:center">
+<h1>Gifted Rabbit</h1>
+<p>Gifted Rabbit posts its own product videos to the Gifted Rabbit TikTok account.</p>
+<p>Sign in with TikTok so the app can send videos to your TikTok drafts.</p>
+<p><a id="login" href="#" style="display:inline-block;background:#000;color:#fff;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:bold">Continue with TikTok</a></p>
+<p style="margin-top:40px;font-size:14px"><a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Service</a></p>
+<script>
+var state = Math.random().toString(36).slice(2);
+sessionStorage.setItem('tt_state', state);
+var params = new URLSearchParams({
+  client_key: 'awg1hk01bxza78pr',
+  scope: 'user.info.basic,video.upload',
+  response_type: 'code',
+  redirect_uri: 'https://toobad9696.github.io/callback.html',
+  state: state
+});
+document.getElementById('login').href = 'https://www.tiktok.com/v2/auth/authorize/?' + params.toString();
+</script>
+</body></html>
