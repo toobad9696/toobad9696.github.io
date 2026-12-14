@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Gifted Rabbit Privacy Policy</title></head>
+<body style="font-family:Arial,sans-serif;max-width:760px;margin:40px auto;padding:0 16px;line-height:1.6">
+<h1>Gifted Rabbit Privacy Policy</h1>
+<p>Last updated: December 13, 2026</p>
+<p>Gifted Rabbit ("we", "us") makes an app that helps us post our own videos to our own TikTok account. This policy explains what information the app uses and how.</p>
+<h2>Information we use</h2>
+<ul>
+<li>Basic TikTok account information you allow, such as your display name and profile picture.</li>
+<li>Access tokens that TikTok gives the app after you sign in, so the app can act only with the permissions you approved.</li>
+<li>Videos, captions and other content you choose to upload through the app.</li>
+</ul>
+<h2>How we use it</h2>
+<p>We use this information only to sign you in and to post or manage the content you choose. We do not sell your information, and we do not use it for advertising.</p>
+<h2>Sharing</h2>
+<p>Your information is shared only with TikTok, as needed to post your content, or when the law requires it.</p>
+<h2>Storage and deletion</h2>
+<p>We keep access tokens only as long as needed to provide the app. You can remove the app's access at any time in your TikTok settings, and you can ask us to delete any information we hold about you.</p>
+<h2>Children</h2>
+<p>The app is not meant for anyone under 13, and we do not knowingly collect their information.</p>
+<h2>Changes</h2>
+<p>We may update this policy. The date at the top shows the latest version.</p>
+<h2>Contact</h2>
+<p>Questions? Message Gifted Rabbit on TikTok or YouTube.</p>
+</body></html>

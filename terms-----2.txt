@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Gifted Rabbit Terms of Service</title></head>
+<body style="font-family:Arial,sans-serif;max-width:760px;margin:40px auto;padding:0 16px;line-height:1.6">
+<h1>Gifted Rabbit Terms of Service</h1>
+<p>Last updated: December 13, 2026</p>
+<p>By using the Gifted Rabbit app, you agree to these terms.</p>
+<h2>What the app does</h2>
+<p>The app lets an approved user post and manage videos on their own TikTok account using TikTok's official tools.</p>
+<h2>Your responsibilities</h2>
+<ul>
+<li>You must follow TikTok's Terms of Service and Community Guidelines.</li>
+<li>You are responsible for the content you post, and you must have the rights to it.</li>
+<li>You must not use the app for anything illegal, harmful or abusive.</li>
+</ul>
+<h2>Availability</h2>
+<p>The app is provided "as is." We may change, pause or stop it at any time, and we do not guarantee it will always work.</p>
+<h2>Liability</h2>
+<p>To the extent the law allows, Gifted Rabbit is not liable for any loss that comes from using the app.</p>
+<h2>Ending use</h2>
+<p>You can stop using the app at any time by removing its access in your TikTok settings. We may end access if these terms are broken.</p>
+<h2>Changes</h2>
+<p>We may update these terms. The date at the top shows the latest version.</p>
+<h2>Contact</h2>
+<p>Questions? Message Gifted Rabbit on TikTok or YouTube.</p>
+</body></html>
