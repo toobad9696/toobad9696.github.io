@@ -557,7 +557,7 @@ footer p { margin: 0; }
 @media (pointer: coarse) { footer nav a, .top a { min-block-size: 44px; display: inline-flex; align-items: center; } }
 
 /* --- GitHub Pages additions --- */
-.brand img { border-radius: 0; }
+.brand img { border-radius: 22%; object-fit: cover; }
 .tools { margin-block-start: clamp(4rem, 9vw, 11rem); padding-block: clamp(3rem, 6vw, 7rem); background: var(--sheet); grid-template-areas: ". heading heading heading heading ." ". first first second second ."; align-items: start; }
 .tools > .heading { grid-area: heading; max-inline-size: 16ch; }
 .tools > .first { grid-area: first; }
